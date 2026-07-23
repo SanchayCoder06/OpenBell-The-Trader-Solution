@@ -1,0 +1,34 @@
+# 🔔 Open Bell
+
+> **An AI-driven trading journal and behavioral pacemaker preventing max drawdowns for F&O traders.**
+
+Most trading journals on the market are passive autopsy reports—spreadsheets that tell you how much capital you lost after the market has already closed. **Open Bell is an active risk manager.** It is built to solve the core reason 91% of retail traders fail: a lack of emotional control and discipline.
+
+## 🧠 The Core Pillars
+
+### 1. An AI-Driven Trading Journal
+Instead of staring at a sea of dead numbers, Open Bell utilizes **BellAi**—an active Agentic AI. BellAi analyzes the dense JSON payload of your daily trades, evaluates your strategy tags, and explicitly points out where your capital is leaking. It turns raw data into structured, actionable intelligence.
+
+### 2. A Behavioral Pacemaker
+A medical pacemaker ensures a healthy rhythm; Open Bell ensures a disciplined trading rhythm. By setting strict pre-market rules, tracking time-based behaviors, and aggressively visualizing the hidden drain of brokerage and STT, it forces traders to confront bad habits like over-leveraging before they spiral.
+
+### 3. Preventing Max Drawdowns (Real-Time Circuit Breakers)
+We stop the bleeding in real-time. If a trader sets a max daily loss limit, our system calculates their real-time Net P&L. The moment they cross that threshold, Open Bell triggers aggressive circuit breakers to prevent the catastrophic "revenge trading" that wipes out accounts.
+
+### 4. Built for F&O Traders
+Options buying and scalping in India is a hyper-volatile environment where exchange transaction charges and lot-size multipliers can silently destroy profitability. Our Net P&L engine calculates the exact cost of a trade down to the last rupee, showing F&O traders exactly what they need to capture just to break even.
+
+---
+
+## 🏗️ Architecture & Tech Stack
+
+To handle high-frequency concurrent user sessions and precise financial math, Open Bell is built on a highly scalable microservices architecture:
+
+*   **Frontend (The Cockpit):** React.js (MERN Stack) heavily styled with Tailwind CSS for a distraction-free, desktop-first Progressive Web App (PWA).
+*   **Backend (The Vault):** Node.js and Express for rapid API routing, paired with **Java Spring Boot** to handle complex, multithreaded financial logic and strict type-safety.
+*   **Database:** MongoDB for flexible trade logging and user settings, alongside robust relational databases for transactional integrity.
+*   **AI Engine:** Python-based Machine Learning microservices (TensorFlow/Keras) handling predictive behavioral alerts and structured LLM prompting for BellAi.
+
+## 🚀 Getting Started
+
+*(Add your installation and local setup instructions here)*
